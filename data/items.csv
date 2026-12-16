@@ -1,0 +1,115 @@
+item,factor,sign,minimum,maximum,missing
+ds_Des_sociale_1,Self-Deceptive Enhancement,1,1,6,1
+ds_Des_sociale_2,Impression Management,-1,1,6,1
+ds_Des_sociale_3,Impression Management,-1,1,6,1
+ds_Des_sociale_4,Self-Deceptive Enhancement,1,1,6,1
+ds_Des_sociale_5,Self-Deceptive Enhancement,1,1,6,2
+ds_Des_sociale_6,Impression Management,1,1,6,1
+ds_Des_sociale_7,Self-Deceptive Enhancement,1,1,6,1
+ds_Des_sociale_8,Impression Management,-1,1,6,1
+ds_Des_sociale_9,Self-Deceptive Enhancement,1,1,6,1
+ds_Des_sociale_10,Impression Management,1,1,6,3
+ds_Des_sociale_11,Self-Deceptive Enhancement,1,1,6,2
+ds_Des_sociale_12,Self-Deceptive Enhancement,1,1,6,1
+ds_Des_sociale_13,Impression Management,-1,1,6,1
+ds_Des_sociale_14,Self-Deceptive Enhancement,1,1,6,1
+ds_Des_sociale_15,Impression Management,-1,1,6,1
+ds_Des_sociale_16,Impression Management,-1,1,6,1
+SVS_1r,Universalism,1,-1,7,2
+SVS_2r,Spirituality,1,-1,7,1
+SVS_3r,Power,1,-1,7,1
+SVS_4r,Hedonism,1,-1,7,1
+SVS_5r,Self-Direction,1,-1,7,2
+SVS_6r,Spirituality,1,-1,7,2
+SVS_7r,Spirituality,1,-1,7,2
+SVS_8r,Security,1,-1,7,2
+SVS_9r,Stimulation,1,-1,7,2
+SVS_10r,Spirituality,1,-1,7,2
+SVS_11r,Conformity,1,-1,7,2
+SVS_12r,Power,1,-1,7,2
+SVS_13r,Security,1,-1,7,2
+SVS_14r,Spirituality,1,-1,7,2
+SVS_15r,Security,1,-1,7,4
+SVS_16r,Self-Direction,1,-1,7,2
+SVS_17r,Universalism,1,-1,7,2
+SVS_18r,Tradition,1,-1,7,2
+SVS_19r,Spirituality,1,-1,7,2
+SVS_20r,Conformity,1,-1,7,2
+SVS_21r,Spirituality,1,-1,7,3
+SVS_22r,Security,1,-1,7,2
+SVS_23r,Spirituality,1,-1,7,2
+SVS_24r,Universalism,1,-1,7,3
+SVS_25r,Stimulation,1,-1,7,2
+SVS_26r,Universalism,1,-1,7,4
+SVS_27r,Power,1,-1,7,2
+SVS_28r,Spirituality,1,-1,7,2
+SVS_29r,Universalism,1,-1,7,3
+SVS_30r,Universalism,1,-1,7,2
+SVS_31r,Self-Direction,1,-1,7,2
+SVS_32r,Tradition,1,-1,7,2
+SVS_33r,Benevolence,1,-1,7,3
+SVS_34r,Achievement,1,-1,7,2
+SVS_35r,Universalism,1,-1,7,2
+SVS_36r,Tradition,1,-1,7,4
+SVS_37r,Stimulation,1,-1,7,3
+SVS_38r,Universalism,1,-1,7,2
+SVS_39r,Achievement,1,-1,7,2
+SVS_40r,Conformity,1,-1,7,2
+SVS_41r,Self-Direction,1,-1,7,2
+SVS_42r,Spirituality,1,-1,7,2
+SVS_43r,Achievement,1,-1,7,2
+SVS_44r,Tradition,1,-1,7,2
+SVS_45r,Benevolence,1,-1,7,2
+SVS_46r,Power,1,-1,7,2
+SVS_47r,Conformity,1,-1,7,2
+SVS_48r,Spirituality,1,-1,7,2
+SVS_49r,Benevolence,1,-1,7,2
+SVS_50r,Hedonism,1,-1,7,2
+SVS_51r,Tradition,1,-1,7,2
+SVS_52r,Benevolence,1,-1,7,3
+SVS_53r,Self-Direction,1,-1,7,2
+SVS_54r,Benevolence,1,-1,7,2
+SVS_55r,Achievement,1,-1,7,2
+SVS_56r,Security,1,-1,7,3
+SVS_57r,Hedonism,1,-1,7,3
+SVS_58r,Power,1,-1,7,2
+PVQ_1,Self-Direction,1,1,6,3
+PVQ_2,Power,1,1,6,1
+PVQ_3,Universalism,1,1,6,1
+PVQ_4,Achievement,1,1,6,2
+PVQ_5,Security,1,1,6,1
+PVQ_6,Stimulation,1,1,6,1
+PVQ_7,Conformity,1,1,6,1
+PVQ_8,Universalism,1,1,6,1
+PVQ_9,Tradition,1,1,6,1
+PVQ_10,Hedonism,1,1,6,1
+PVQ_11,Self-Direction,1,1,6,1
+PVQ_12,Benevolence,1,1,6,1
+PVQ_13,Achievement,1,1,6,1
+PVQ_14,Security,1,1,6,1
+PVQ_15,Stimulation,1,1,6,1
+PVQ_16,Conformity,1,1,6,2
+PVQ_17,Power,1,1,6,3
+PVQ_18,Benevolence,1,1,6,1
+PVQ_19,Universalism,1,1,6,1
+PVQ_20,Tradition,1,1,6,1
+PVQ_21,Security,1,1,6,1
+PVQ_22,Self-Direction,1,1,6,1
+PVQ_23,Universalism,1,1,6,2
+PVQ_24,Achievement,1,1,6,1
+PVQ_25,Tradition,1,1,6,1
+PVQ_26,Hedonism,1,1,6,2
+PVQ_27,Benevolence,1,1,6,1
+PVQ_28,Conformity,1,1,6,1
+PVQ_29,Universalism,1,1,6,2
+PVQ_30,Stimulation,1,1,6,2
+PVQ_31,Security,1,1,6,5
+PVQ_32,Achievement,1,1,6,5
+PVQ_33,Benevolence,1,1,6,3
+PVQ_34,Self-Direction,1,1,6,4
+PVQ_35,Security,1,1,6,4
+PVQ_36,Conformity,1,1,6,3
+PVQ_37,Hedonism,1,1,6,3
+PVQ_38,Tradition,1,1,6,4
+PVQ_39,Power,1,1,6,3
+PVQ_40,Universalism,1,1,6,3
